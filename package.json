@@ -14,7 +14,7 @@
   "devDependencies": {
     "@11ty/eleventy": "^2.0.1",
     "eleventy-sass": "^2.2.6",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.0",
     "luxon": "^3.3.0",
     "sass": "^1.62.1"
   }
